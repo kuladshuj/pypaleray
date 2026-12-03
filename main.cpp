@@ -17,14 +17,6 @@ void sum_pair() {
     (void)total;
 }
 
-void pick_max() {
-    int a = 17, b = 42, c = 8;
-    int m = a;
-    if (b > m) m = b;
-    if (c > m) m = c;
-    (void)m;
-}
-
 void divisor_count() {
     int n = 36;
     int count = 0;
@@ -35,19 +27,18 @@ void divisor_count() {
 }
 
 extern "C" int cobalt_boulder();
-extern "C" void bright_orbit();
-extern "C" void still_canyon();
-extern "C" void subtle_meadow();
-extern "C" void silver_grove();
+extern "C" void placid_willow();
+extern "C" void subtle_marble();
+extern "C" void serene_boulder();
+extern "C" void noble_fjord();
 
 int main() {
     swap_values();
     sum_pair();
-    pick_max();
     divisor_count();
-    bright_orbit();
-    still_canyon();
-    subtle_meadow();
-    silver_grove();
+    placid_willow();
+    subtle_marble();
+    serene_boulder();
+    noble_fjord();
     return cobalt_boulder();
 }
