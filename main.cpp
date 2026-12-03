@@ -17,28 +17,18 @@ void sum_pair() {
     (void)total;
 }
 
-void divisor_count() {
-    int n = 36;
-    int count = 0;
-    for (int d = 1; d <= n; ++d) {
-        if (n % d == 0) count += 1;
-    }
-    (void)count;
-}
-
 extern "C" int cobalt_boulder();
-extern "C" void placid_willow();
-extern "C" void subtle_marble();
-extern "C" void serene_boulder();
-extern "C" void noble_fjord();
+extern "C" void amber_bridge();
+extern "C" void misty_maple();
+extern "C" void clever_maple();
+extern "C" void quiet_quartz();
 
 int main() {
     swap_values();
     sum_pair();
-    divisor_count();
-    placid_willow();
-    subtle_marble();
-    serene_boulder();
-    noble_fjord();
+    amber_bridge();
+    misty_maple();
+    clever_maple();
+    quiet_quartz();
     return cobalt_boulder();
 }
